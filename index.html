@@ -80,7 +80,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:url("data:i
     <a class="cue2" href="#invitation">Scroll down ⌄</a>
     <div class="bot">
       <b>Sunday, 27 December 2026</b>
-      <span>4:00 p.m. – 7:00 p.m.</span>
+      <span>5:30 p.m. – 7:30 p.m.</span>
     </div>
   </div>
 </div>
@@ -103,7 +103,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:url("data:i
     <p class="d" style="font-weight:600;font-size:24px">Sunday</p>
     <div class="big">27</div>
     <p class="d" style="font-weight:600;font-size:24px">December 2026</p>
-    <p style="margin-top:14px"><b>4:00 p.m.</b> to <b>7:00 p.m.</b><br>Cake cutting at <b>6:00 p.m.</b></p>
+    <p style="margin-top:14px"><b>5:30 p.m.</b> to <b>7:30 p.m.</b><br>Cake cutting at <b>6:30 p.m.</b></p>
   </div>
   <p class="muted" style="margin-top:18px">Counting down to the party</p>
   <div class="cd" id="cd">
@@ -121,15 +121,15 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:url("data:i
     <p class="muted">Tap below for the exact location</p>
     <div class="btns">
       <a class="btn" href="https://www.google.com/maps/search/?api=1&query=8.990230,76.704720" target="_blank" rel="noopener">Open Maps</a>
-      <a class="btn o" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Naksh+%26+Neeom%E2%80%99s+First+Birthday&dates=20261227T103000Z/20261227T133000Z&location=8.990230,76.704720" target="_blank" rel="noopener">Add to Calendar</a>
+      <a class="btn o" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Naksh+%26+Neeom%E2%80%99s+First+Birthday&dates=20261227T120000Z/20261227T140000Z&location=8.990230,76.704720" target="_blank" rel="noopener">Add to Calendar</a>
     </div>
   </div>
   <div class="card wrap" style="margin-top:26px">
     <dl>
       <dt>Children</dt><dd>Naksh &amp; Neeom</dd>
       <dt>Date</dt><dd>Sunday, 27 December 2026</dd>
-      <dt>Time</dt><dd>4:00 p.m. – 7:00 p.m.</dd>
-      <dt>Cake cutting</dt><dd>6:00 p.m.</dd>
+      <dt>Time</dt><dd>5:30 p.m. – 7:30 p.m.</dd>
+      <dt>Cake cutting</dt><dd>6:30 p.m.</dd>
       <dt>Venue</dt><dd>Our home</dd>
       <dt>Parents</dt><dd>Nitheesh N &amp; Aswathy S</dd>
     </dl>
@@ -152,7 +152,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:url("data:i
 
 <script>
 (function(){
-  var target=new Date("2026-12-27T16:00:00+05:30").getTime();
+  var target=new Date("2026-12-27T17:30:00+05:30").getTime();
   function pad(n){return String(n).padStart(2,"0")}
   function tick(){
     var t=Math.max(0,target-Date.now());
@@ -162,7 +162,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:url("data:i
     document.getElementById("s").textContent=pad(Math.floor(t/1e3)%60);
   }
   tick(); setInterval(tick,1000);
-  var msg="You’re invited to Naksh & Neeom’s first birthday on Sunday, 27 December 2026, 4–7 p.m.! ";
+  var msg="You’re invited to Naksh & Neeom’s first birthday on Sunday, 27 December 2026, 5:30–7:30 p.m.! ";
   document.getElementById("wa").href="https://wa.me/?text="+encodeURIComponent(msg+location.href);
 })();
 </script>
